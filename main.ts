@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Scorpio: a secret you buried years ago surfaces — git blame has found your temporary fix from 2021.";
+  "Gemini: your words carry extra weight this week; one 'quick question' in Slack becomes Thursday's incident review.";
 
 const chars = [...LINE].length;
 if (chars < 1 || chars > 159 || LINE.trim().length === 0) {
